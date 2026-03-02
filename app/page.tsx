@@ -15,21 +15,20 @@ import Marqee from './marqee';
 
 function App() {
 
-  const scrollRef = useRef(null);
+const scrollRef = useRef<HTMLDivElement>(null);
 
+useEffect(() => {
 
-  useEffect(() => {
+  if (!scrollRef.current) return;
 
-    const scroll = new LocomotiveScroll({
-      el: scrollRef.current,
-      smooth: true,
-    });
+  const scroll = new LocomotiveScroll({
+    el: scrollRef.current,
+    smooth: true,
+  } as any);
 
-    return () => {
-      scroll.destroy();
-    };
+  return () => scroll.destroy();
 
-  }, []);
+}, []);
 
 
 

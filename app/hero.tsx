@@ -46,7 +46,7 @@ export default function Hero() {
           </div>
 
           <h1 className="text-5xl md:text-6xl font-extrabold text-white leading-tight">
-            Hi, I'm{' '}
+            Hi, I&apos;m{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">
               Piyush
             </span>

@@ -64,7 +64,7 @@ const handleSubmit = (e: React.FormEvent) => {
           <span className="text-indigo-400 text-sm font-medium tracking-widest uppercase">Contact</span>
         </div>
         <h2 className="text-4xl font-bold text-white mb-12">
-          Let's <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Work Together</span>
+          Let&apos;s <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Work Together</span>
         </h2>
 
         <div
@@ -100,7 +100,7 @@ const handleSubmit = (e: React.FormEvent) => {
             {sent && (
               <div className="flex items-center gap-3 bg-green-600/20 border border-green-500/40 text-green-300 rounded-xl px-4 py-3 text-sm">
                 <CheckCircle2 className="w-4 h-4 flex-shrink-0" />
-                Message sent! I'll get back to you soon.
+                Message sent! I&apos;ll get back to you soon.
               </div>
             )}
             <div className="flex flex-col gap-2">
